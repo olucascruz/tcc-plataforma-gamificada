@@ -46,10 +46,15 @@ Material complementar do Trabalho de Conclusão de Curso sobre uma plataforma de
 
 ## Fluxo de telas
 
-Fontes em TikZ (LaTeX):
+### Instrutor
 
-- [Fluxo do instrutor](imagens/fluxo_de_telas/fluxo_instrutor.tex)
-- [Fluxo do trainee](imagens/fluxo_de_telas/fluxo_trainee.tex)
+![Fluxo de telas do instrutor](imagens/fluxo_de_telas/fluxo_de_tela_instrutor.png)
+
+### Trainee
+
+![Fluxo de telas do trainee](imagens/fluxo_de_telas/fluxo_de_telas_trainee.png)
+
+Fontes em TikZ (LaTeX): [instrutor](imagens/fluxo_de_telas/fluxo_instrutor.tex) e [trainee](imagens/fluxo_de_telas/fluxo_trainee.tex).
 
 ## Arquitetura (modelo C4)
 
